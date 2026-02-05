@@ -1,0 +1,20 @@
+# analysis_options.yaml - Format correct
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Désactiver l'avertissement pour print()
+    avoid_print: false
+    # ou utiliser 'ignore' selon votre version
+    # avoid_print: ignore
+
+analyzer:
+  exclude:
+    - '**/*.g.dart'
+    - '**/*.freezed.dart'
+    - '**/*.gr.dart'
+  
+  errors:
+    # Vous pouvez aussi configurer les erreurs de l'analyzer ici
+    missing_required_param: error
+    unused_import: warning
